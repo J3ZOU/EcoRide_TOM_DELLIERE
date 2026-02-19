@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    color: white;
+    text-align: center;
+}
+body {
+    background-image: url("/EcoRide/Banque/bgFleurs.jpg");
+    background-size: auto;
+    background-position: center;
+    background-repeat: repeat;
+}
+
+header {
+    background-color : #1D7D42;
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+    width : 100%;
+}
+
+.logo {
+    display : flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo_titre {
+    display : flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-right: 20px;
+}
+
+
+.container {
+  display: flex;
+  padding: 20px;
+}
+
+.col_1 {
+  flex: 0 0 25%;
+}
+
+.col_2 {
+    flex: 0 0 50%;
+    justify-content : center;
+    justify-items : center;
+}
+
+
+.col_3 {
+  flex: 0 0 25%;
+  justify-items: right;
+}
+
+.principal {
+    font-size : 20px;
+    font-family : Arial, sans-serif;
+    justify-items: center;
+}
+
+.nav_style {
+    list-style-type : circle;
+}
